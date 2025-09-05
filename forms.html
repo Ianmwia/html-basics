@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Forms</h1>
+    <form action="/submit" method="post">
+        <!--form elements go here-->
+        <label for="username">Username:</label>
+        <input type="text" 
+            id="username" 
+            name="username" 
+            required pattern="[A-Za-z]{4,10}" 
+            title="must be 4 to 10 characters">
+            <!--email-->
+        <label for="email">Email</label>
+        <input type="email" name="email" required>
+
+        <!--password-->
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" required>
+        <!--age-->
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age" min="18" max="65">
+
+        <!--radio button-->
+        <h3>Gender</h3>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="female" value="female">
+
+        <!--checkbox -> select 1 of 2-->
+        <h3>Interests</h3>
+        <label for="coding">coding:</label>
+        <input type="checkbox" name="coding" id="coding" value="coding">
+        <label for="dancing">dancing:</label>
+        <input type="checkbox" name="coding" id="coding" value="coding">
+        <label for="swimming">swimming:</label>
+        <input type="checkbox" name="coding" id="coding" value="coding">
+        <label for="singing">singing:</label>
+        <input type="checkbox" name="coding" id="coding" value="coding">
+        <!--select dropdown-->
+        <label for="country">country</label>
+        <select name="country" id="country">
+            <option value="">Select a country</option>
+            <option value="usa">United states</option>
+            <option value="uk">United Kingdom</option>
+            <option value="canada">Canada</option>
+            <option value="france">France</option>
+            <option value="germany">Germany</option>
+        </select>
+        <!--message textarea-->
+        <label for="message">Message</label>
+        <textarea name="message" id="message" rows="5" cols="50"></textarea>
+        <!--submit-->
+        <input type="submit" name="submit" value="Submit">
+    </form>
+</body>
+</html>

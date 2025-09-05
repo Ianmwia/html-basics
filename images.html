@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images and multimedia</title>
+</head>
+<body>
+    <img src="assets/rodri.jpg" alt="rodri" width="400" height="300">
+    <!--Image maps-->
+    <h1>image map</h1>
+    <p>click the image to open a link</p>
+    <img src="assets/images.jpg" alt="map example" usemap="#examplemap">
+    <!--map element that define the clickable area-->
+    <map name="#examplemap">
+        <!--rectangle clickable areas (x1, x2, y1, y2)-->
+        <area shape="rect" coords="34,44,270,350" alt="zindua school link" href="https://www.zinduaschool.com" target="blank">
+    </map>
+    <!--class work, image and image map-->
+    <section>
+        <h1>Movies</h1>
+        <div>
+            <img src="assets/superman movie.jpg" alt="the superman movie poster">
+        </div>
+        
+        <!--image map -> buy theatre ticket-->
+        <div>
+            <p>click the image to buy a ticket</p>
+            <img src="assets/superman theatre  kenya.jpg" alt="buy superman movie ticket kenya" usemap="#supermanticket">
+            <map name="#supermanticket">
+                <area shape="rect" coords="34,44,270,350" alt="buy superman movie ticket kenya link" href="https://centurycinemax.co.ke/movie/show/superman_%283d%29?cinema=CINE_SARIT" target="blank">
+        </div>
+    </section>
+    <!--Embedding audio-->
+    <h1>Basic audio embedding</h1>
+    <audio controls>
+        <source src="assets/Tyla - Water.mp3" type="audio/mpeg">
+        Your browser does not support the audio element
+    </audio>
+
+    <!--embedding a video-->
+    <h1>Embedding Video</h1>
+    <video controls width="400" height="200" poster="assets/tyla.webp">
+        <source src="assets/Tyla - Water (Official Music Video) - TylaVEVO (720p, h264).mp4" type="video/mp4">
+        Your browser does not support the video content
+    </video>
+
+    <!--embed external content-->
+    <h1>Embedding youtube content</h1>
+    <iframe 
+        src="https://www.youtube.com/embed/watch?v=HCZUu1_SuwQ" frameborder="0" 
+        title="imdontai memes volume 199" allowfullscreen 
+        width="500" height="300">
+    </iframe>
+    
+</body>
+</html>

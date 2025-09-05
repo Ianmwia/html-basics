@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Elements</title>
+</head>
+<body>
+    <!--Header section-->
+    <header>
+        <h1>My Website</h1>
+        <nav>
+            <ul>
+                <!--External links(also called absolute urls)-->
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Main section-->
+    <main>
+        <!--Home section-->
+        <section id="home">
+            <h1>Welcome to our web page!</h1>
+        </section>
+
+        <!--About section-->
+        <section>
+            <h2>About Myself</h2>
+            <p>Ian Mwenda</p>
+            <p>I am  freelance software developer</p>
+        </section>
+        <section>
+            <h2>Some other stuff goes here</h2>
+            <p>This is the other stuff area</p>
+        </section>
+        <section>
+            <h2>My Hobbies</h2>
+                <p>This is a list of my hobbies</p>
+                <ul>
+                    <li>Sports</li>
+                    <li>Video games</li>
+                    <li>Surfing the web</li>
+                </ul>
+        </section>
+        <article aria-labelledby="article-heading">
+            <h2 id="article-heading">Latest News</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corrupti sunt, accusamus impedit fugiat tempore blanditiis exercitationem in cupiditate hic reiciendis placeat. Officiis, accusamus dolor? Eveniet eius nobis veniam! Optio, asperiores.</p>
+        </article>
+        <aside>
+            <h3>Related content</h3>
+            <ul>
+                <li><a href="link1">Link 1</a></li>
+                <li><a href="link2">Link 2</a></li>
+                <li><a href="link3">Link 3</a></li>
+                <li><a href="mailto:myaccounts@dr.com">Send Email</a></li>
+            </ul>
+        </aside>
+
+
+        <div>
+            <section>
+            <h2>About Myself</h2>
+            <p>Ian Mwenda</p>
+            <p>I am  freelance software developer</p>
+        </section>
+        <section>
+            <h2>Some other stuff goes here</h2>
+            <p>This is the other stuff area</p>
+        </section>
+        <section>
+            <h2>My Hobbies</h2>
+                <p>This is a list of my hobbies</p>
+                <ul>
+                    <li>Sports</li>
+                    <li>Video games</li>
+                    <li>Surfing the web</li>
+                </ul>
+        </section>
+        </div>
+        <section id="contact">
+        <!--Validations are ways of checking user input-->
+        <!--Attributes are additional info on elements-->
+            <input type="text" name="username" required>Type in Something
+            <input type="email" name="email" pattern>Type in Something
+            <input type="text" name="email" pattern="[A-Za-z] {4,10}" required title="Username must be atleast 4-10 letters">Type in Something
+            <input type="number" name="age" min="18" max="99" required>
+            <input type="text" name="username" maxlength="20">
+        </section>
+        
+    </main>
+    <!--Footer sectiom-->
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="https://www.facebook.com">Facebook</a></li>
+                <li><a href="https://www.whatsapp.com">Whatsapp</a></li>
+                <li><a href="https://www.linkedin.com">LinkedIn</a></li>
+                <li><a href="https://www.x.com">X</a></li>
+                <li><a href="https://www.tiktok.com">Tiktok</a></li>
+            </ul>
+        </nav>
+        <p>&copy; 2025 My Website . All rights reserved</p>
+    </footer>
+</body>
+</body>
+</html>
